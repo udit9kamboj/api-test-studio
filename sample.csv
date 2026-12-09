@@ -1,0 +1,5 @@
+VIN,FIN,LicensePlate,ExpectedErrorCode
+DEMO001,,,
+DEMO002,,,
+INVALID,,,ERR-R400
+,,DEMO-PLATE,
